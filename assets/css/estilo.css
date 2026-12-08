@@ -4,33 +4,93 @@
 
 body {
     margin: 0;
-    background-color: #f8f7f3;
-    color: #252525;
+    background-color: #f5f3f7;
+    color: #29252e;
     font-family: Arial, sans-serif;
     line-height: 1.7;
 }
 
+/* Cabecalho */
+
 header {
-    max-width: 960px;
-    margin: auto;
-    padding: 20px;
-    border-bottom: 1px solid #d4d1ca;
+    background-color: #382550;
+    color: #ffffff;
+    padding: 25px max(20px, calc((100% - 1000px) / 2));
+    border-bottom: 4px solid #eac34f;
 }
 
 header h2 {
-    font-size: 22px;
-    margin: 0 0 15px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #eac34f;
+    margin: 0 0 18px;
 }
+
+/* Navegacao */
 
 nav {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 18px;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #eac34f;
+    text-decoration: underline;
+}
+
+/* Conteudo principal */
+
+main {
+    max-width: 1000px;
+    min-height: 75vh;
+    margin: auto;
+    padding: 45px 25px;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    color: #382550;
+}
+
+h2 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+.subtitulo {
+    color: #716779;
+    font-size: 14px;
+}
+
+section {
+    background-color: #ffffff;
+    margin: 25px 0;
+    padding: 28px;
+    border: 1px solid #dfd9e6;
+    border-left: 4px solid #eac34f;
+    border-radius: 8px;
+}
+
+p {
+    margin: 12px 0;
 }
 
 a {
-    color: #59634f;
+    color: #694493;
     text-decoration: none;
 }
 
@@ -38,43 +98,12 @@ a:hover {
     text-decoration: underline;
 }
 
-nav a {
-    font-size: 14px;
-}
-
-main {
-    max-width: 960px;
-    min-height: 70vh;
-    margin: auto;
-    padding: 50px 20px;
-}
-
-h1 {
-    font-size: 36px;
-    line-height: 1.2;
-    font-weight: normal;
-}
-
-h2 {
-    font-size: 23px;
-    font-weight: normal;
-}
-
-.subtitulo {
-    color: #77736c;
-    font-size: 14px;
-}
-
-section {
-    margin: 35px 0;
-    padding-top: 15px;
-    border-top: 1px solid #d4d1ca;
-}
+/* Imagens e videos */
 
 img {
     max-width: 100%;
     height: auto;
-    border-radius: 3px;
+    border-radius: 6px;
 }
 
 iframe, video {
@@ -82,24 +111,27 @@ iframe, video {
     max-width: 720px;
     aspect-ratio: 16 / 9;
     border: none;
+    border-radius: 6px;
 }
 
+/* Botoes */
+
 button {
-    padding: 8px 12px;
-    border: 1px solid #aaa;
-    background: transparent;
-    color: inherit;
-    border-radius: 3px;
+    background-color: #eac34f;
+    color: #382550;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
     cursor: pointer;
 }
 
-footer {
-    max-width: 960px;
-    margin: auto;
-    padding: 20px;
-    border-top: 1px solid #d4d1ca;
-    font-size: 13px;
+button:hover {
+    background-color: #f5d77a;
 }
+
+/* Carrossel */
 
 .carrossel {
     max-width: 650px;
@@ -113,32 +145,68 @@ footer {
     object-fit: contain;
 }
 
+.carrossel button {
+    margin: 15px 4px 0;
+}
+
 [hidden] {
     display: none !important;
 }
 
+/* Rodape */
+
+footer {
+    background-color: #382550;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+    border-top: 4px solid #eac34f;
+}
+
+/* Modo noturno */
+
 .escuro {
-    background-color: #202020;
-    color: #eeeeee;
-}
-
-.escuro a {
-    color: #b4c4a8;
-}
-
-.escuro .subtitulo {
-    color: #bbbbbb;
+    background-color: #19151f;
+    color: #eee9f2;
 }
 
 .escuro header,
-.escuro footer,
-.escuro section {
-    border-color: #494949;
+.escuro footer {
+    background-color: #251933;
 }
 
+.escuro section {
+    background-color: #2c2436;
+    border-color: #493b59;
+    border-left-color: #eac34f;
+}
+
+.escuro h1 {
+    color: #d5b9f5;
+}
+
+.escuro a {
+    color: #d5b9f5;
+}
+
+.escuro nav a {
+    color: #ffffff;
+}
+
+.escuro nav a:hover {
+    color: #eac34f;
+}
+
+.escuro .subtitulo {
+    color: #bcb2c7;
+}
+
+/* Adaptacao para celular */
+
 @media (max-width: 600px) {
-    h1 {
-        font-size: 28px;
+    header {
+        padding: 20px;
     }
 
     nav {
@@ -146,142 +214,22 @@ footer {
     }
 
     main {
-        padding: 30px 20px;
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    section {
+        padding: 18px;
     }
 
     .slide {
         height: 230px;
-    }
-}
-body {
-    background-color: #f3f5f7;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #293444;
-    line-height: 1.7;
-    margin: 0;
-}
-
-header {
-    background-color: #203044;
-    color: white;
-    padding: 20px;
-    border-bottom: 3px solid #7393b3;
-}
-
-header h1, header h2 {
-    color: white;
-    margin: 0 0 12px;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-nav a {
-    color: #e5eaf0;
-    text-decoration: none;
-    padding: 8px 12px;
-    border-radius: 5px;
-    transition: background-color 0.2s;
-}
-
-nav a:hover {
-    background-color: #40566e;
-    color: white;
-}
-
-main {
-    max-width: 1000px;
-    margin: 35px auto;
-    padding: 0 20px;
-}
-
-main h1 {
-    font-size: 32px;
-    margin-bottom: 20px;
-}
-
-h2 {
-    font-size: 23px;
-}
-
-section, article {
-    background-color: white;
-    padding: 25px;
-    margin-bottom: 22px;
-    border: 1px solid #e0e4e9;
-    border-radius: 10px;
-}
-
-p {
-    margin-bottom: 16px;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-}
-
-button {
-    background-color: #40566e;
-    color: white;
-    padding: 10px 16px;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
-button:hover {
-    opacity: 0.85;
-}
-
-footer {
-    background-color: #203044;
-    color: #e0e6ed;
-    text-align: center;
-    padding: 24px;
-    margin-top: 40px;
-}
-
-body.escuro,
-body.dark,
-body.dark-mode {
-    background-color: #161c24;
-    color: #e4e9ef;
-}
-
-body.escuro section,
-body.escuro article,
-body.dark section,
-body.dark article,
-body.dark-mode section,
-body.dark-mode article {
-    background-color: #222c38;
-    border-color: #354353;
-    color: #e4e9ef;
-}
-
-/* pra celular */
-
-@media (max-width: 600px) {
-    main {
-        margin: 20px auto;
-        padding: 0 14px;
-    }
-
-    main h1 {
-        font-size: 27px;
-    }
-
-    section, article {
-        padding: 18px;
-    }
-
-    nav a {
-        font-size: 14px;
     }
 }
