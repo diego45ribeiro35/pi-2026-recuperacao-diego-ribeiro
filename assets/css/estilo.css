@@ -247,8 +247,6 @@ footer {
     margin-top: 40px;
 }
 
-/* Modo noturno */
-
 body.escuro,
 body.dark,
 body.dark-mode {
@@ -265,4 +263,25 @@ body.dark-mode article {
     background-color: #222c38;
     border-color: #354353;
     color: #e4e9ef;
+}
+
+/* pra celular */
+
+@media (max-width: 600px) {
+    main {
+        margin: 20px auto;
+        padding: 0 14px;
+    }
+
+    main h1 {
+        font-size: 27px;
+    }
+
+    section, article {
+        padding: 18px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
 }
