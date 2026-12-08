@@ -43,11 +43,12 @@ Nomes em letras minúsculas, sem acentos e sem espaços.
 ## Lista de verificação
 
 - [x] Repositório público com nome correto
-- [ ] Professor adicionado como colaborador
+- [x] Convite de colaboração enviado ao professor.
+      Aguardando a aceitação.
 - [x] Site publicado pelo GitHub Pages
 - [ ] Todos os conteúdos integrados por Pull Request
 - [x] Menu de navegação funcional
-- [ ] Sobre Nós e Onde Vivemos completos
+- [x] Sobre Nós e Onde Vivemos completos
 - [ ] TCTs com três ações municipais e fontes
 - [x] Crônica publicada
 - [ ] Vídeo pessoal
